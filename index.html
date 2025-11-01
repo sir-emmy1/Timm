@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nurse Portfolio — Temitope Odushola</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">Nurse <span class="accent">Portfolio</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <h1>Hello — I'm <span class="name">Temitope Odushola</span></h1>
+        <p class="role"><span id="typed"></span></p>
+        <p class="lead">Compassionate registered nurse with experience in patient care, emergency response, and health education.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <a class="btn outline" href="#experience">My Experience</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="profile-card reveal">
+          <img src="you.jpg" alt="Nurse photo" class="profile-pic" />
+          <h3>Temitope odushola</h3>
+          <p>Auxillary Nurse</p>
+          <div class="profile-stats">
+            <div><strong>10+</strong><span>Years</span></div>
+            <div><strong>2000+</strong><span>Patients</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section container reveal">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <p>
+          I am a dedicated Registered Nurse who believes in compassionate, patient-centered care.
+          I specialize in emergency care, patient education and chronic disease management.
+        </p>
+        <ul>
+          <li>Auxillary Nurse (AN)</li>
+          <li>Emergency Response & Triage</li>
+          <li>Patient & Family Education</li>
+          <li>Wound Care & Medication Management</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Patient Care</h3>
+          <p>Holistic assessments, vitals monitoring and compassionate bedside care.</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Emergency Response</h3>
+          <p>Triage, rapid assessment and life-saving procedures under pressure.</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Health Education</h3>
+          <p>Patient teaching, medication counseling and follow-up plans.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <h2 class="reveal">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="time">2018 — Present</div>
+          <div class="content">
+            <h4>Senior Registered Nurse — City Hospital</h4>
+            <p>Lead nursing teams, coordinate patient care, run education programs and oversee quality improvement projects.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="time">2013 — 2018</div>
+          <div class="content">
+            <h4>Registered Nurse — Sunrise Clinic</h4>
+            <p>Provided outpatient & emergency care, assisted physicians, and focused on patient education and chronic disease support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2>Contact</h2>
+      <p class="muted">Fill the fields and choose how you'd like to reach out.</p>
+
+      <form id="contactForm" class="contact-form" onsubmit="return false;">
+        <input id="nameInput" type="text" placeholder="Your Name" required />
+        <input id="emailInput" type="email" placeholder="Your Email" required />
+        <textarea id="messageInput" rows="5" placeholder="Your Message" required></textarea>
+
+        <div class="contact-buttons">
+          <button type="button" id="whatsappBtn" class="btn whatsapp">💬 WhatsApp</button>
+          <button type="button" id="smsBtn" class="btn sms">📱 SMS</button>
+          <button type="button" id="emailBtn" class="btn email">✉️ Email</button>
+          <button type="button" id="callBtn" class="btn call">📞 Call</button>
+        </div>
+      </form>
+
+      <p class="contact-info">Or email directly: <a id="directEmail" href="mailto:siremmy7111@yahoo.com">siremmy7111@yahoo.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span>Temmy health limited</p>
+    </div>
+  </footer>
+
+  <!-- Popup Message -->
+  <div id="popup" class="popup">✅ Message ready to send!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
